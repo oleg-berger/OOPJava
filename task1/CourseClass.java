@@ -83,7 +83,7 @@ public class CourseClass {
 
     public void removeStudent(int id)
     {
-        if (id <= 0 || id >= Students.size()) {
+        if (id < 0 || id >= Students.size()) {
             throw new IllegalArgumentException();
         }
         Students.remove(id);

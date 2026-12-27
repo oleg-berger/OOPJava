@@ -1,0 +1,401 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 2
+/Kids [ 3 0 R 8 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595 842 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 2139
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+BT
+/F2 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 65 777 Tm
+(Astana IT University) Tj
+T*
+ET
+BT
+1 0 0 1 65 760 Tm
+(CS 2155 Object\055Oriented Programming \050Java\051) Tj
+T*
+ET
+BT
+1 0 0 1 65 743 Tm
+(Assignment 1\056 Classes and Methods) Tj
+T*
+ET
+BT
+1 0 0 1 65 726 Tm
+(Berezin Oleg\054 IT\0552608\054 Variant 7) Tj
+T*
+ET
+BT
+1 0 0 1 65 709 Tm
+T*
+ET
+BT
+1 0 0 1 65 692 Tm
+T*
+ET
+BT
+1 0 0 1 65 675 Tm
+(How I organised the classes) Tj
+T*
+ET
+BT
+1 0 0 1 65 648 Tm
+(I used CourseClass to keep track of one course and its students\056 If I enter only a name\054 the first) Tj
+T*
+ET
+BT
+1 0 0 1 65 631 Tm
+(constructor calls the second one with 96 hours and 1 credit\056 A shared counter gives each course) Tj
+T*
+ET
+BT
+1 0 0 1 65 614 Tm
+(a unique ID\056 I made the ID final because changing it would make the course hard to find\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 587 Tm
+(The fields are private\056 The setters let me check values before saving them\056 I can enrol a student\054) Tj
+T*
+ET
+BT
+1 0 0 1 65 570 Tm
+(remove a student by name or list index\054 and print the students who are still on the list\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 543 Tm
+(University stores up to six courses\056 It puts each new course in the first free slot and prints) Tj
+T*
+ET
+BT
+1 0 0 1 65 526 Tm
+(\042University is full\042 if all six slots are taken\056 To find or remove a course\054 it skips empty slots and) Tj
+T*
+ET
+BT
+1 0 0 1 65 509 Tm
+(compares IDs\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 482 Tm
+(The main class runs the example\056 TestCourse runs the checks separately\056 Both use University) Tj
+T*
+ET
+BT
+1 0 0 1 65 465 Tm
+(and CourseClass\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 438 Tm
+(Program output) Tj
+T*
+ET
+BT
+1 0 0 1 65 411 Tm
+(ID 1 Name Object oriented programming Credits 1 Duration 96 hour) Tj
+T*
+ET
+BT
+1 0 0 1 65 394 Tm
+(ID 2 Name Assembly Credits 5 Duration 96 hour) Tj
+T*
+ET
+BT
+1 0 0 1 65 377 Tm
+(0\0560) Tj
+T*
+ET
+BT
+1 0 0 1 65 360 Tm
+(0) Tj
+T*
+ET
+BT
+1 0 0 1 65 343 Tm
+(ID 2 Name Assembly Credits 5 Duration 96 hour) Tj
+T*
+ET
+BT
+1 0 0 1 65 326 Tm
+(null) Tj
+T*
+ET
+BT
+1 0 0 1 65 309 Tm
+(Suleiman Sanzhar) Tj
+T*
+ET
+BT
+1 0 0 1 65 292 Tm
+(Zhongarbay Assylzhan) Tj
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Contents 9 0 R
+/MediaBox [ 0 0 595 842 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+9 0 obj
+<<
+/Length 2426
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+BT
+/F2 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 65 777 Tm
+(The first two numbers are zero because main calculates the average and maximum before) Tj
+T*
+ET
+BT
+1 0 0 1 65 760 Tm
+(adding the courses\056 After adding both\054 it finds Assembly by ID\056 Removing course 1 leaves its) Tj
+T*
+ET
+BT
+1 0 0 1 65 743 Tm
+(slot empty\054 so the next search for that ID returns null\056 The last two lines show who is still) Tj
+T*
+ET
+BT
+1 0 0 1 65 726 Tm
+(enrolled\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 699 Tm
+(Validation and testing) Tj
+T*
+ET
+BT
+1 0 0 1 65 672 Tm
+(Credits and hours must be positive\056 The constructor uses the same setters as later updates\056 Both) Tj
+T*
+ET
+BT
+1 0 0 1 65 655 Tm
+(throw IllegalArgumentException for zero or negative values\056 In the last test\054 catching this) Tj
+T*
+ET
+BT
+1 0 0 1 65 638 Tm
+(exception means the program correctly rejected a value of \0555 credits\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 611 Tm
+(PASS\072 name equal java) Tj
+T*
+ET
+BT
+1 0 0 1 65 594 Tm
+(PASS\072 Duration in hour equal 128) Tj
+T*
+ET
+BT
+1 0 0 1 65 577 Tm
+(PASS\072 Credits equal) Tj
+T*
+ET
+BT
+1 0 0 1 65 560 Tm
+(PASS\072 Id is different) Tj
+T*
+ET
+BT
+1 0 0 1 65 543 Tm
+(PASS\072 Average credits equal 0) Tj
+T*
+ET
+BT
+1 0 0 1 65 526 Tm
+(PASS\072 Possible find by id) Tj
+T*
+ET
+BT
+1 0 0 1 65 509 Tm
+(PASS\072 Remove is sucess) Tj
+T*
+ET
+BT
+1 0 0 1 65 492 Tm
+(PASS\072 Negative credits) Tj
+T*
+ET
+BT
+1 0 0 1 65 465 Tm
+(All eight checks passed\056 The six normal checks covered the course name\054 duration\054 credits\054) Tj
+T*
+ET
+BT
+1 0 0 1 65 448 Tm
+(distinct IDs\054 lookup and removal\056 The boundary check confirmed that an empty university) Tj
+T*
+ET
+BT
+1 0 0 1 65 431 Tm
+(returns an average of zero\056 The invalid input check covered negative credits\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 404 Tm
+(What I learned) Tj
+T*
+ET
+BT
+1 0 0 1 65 377 Tm
+(At first I used the course ID as the array index\056 Then I realised that a new course could take the) Tj
+T*
+ET
+BT
+1 0 0 1 65 360 Tm
+(slot of a deleted course and still have a different ID\056 That helped me understand why I needed a) Tj
+T*
+ET
+BT
+1 0 0 1 65 343 Tm
+(loop\056 I also learned to count only occupied slots when calculating the average\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 316 Tm
+(AI use) Tj
+T*
+ET
+BT
+1 0 0 1 65 289 Tm
+(I used ChatGPT to help me understand the course material and create the UML class diagram\056) Tj
+T*
+ET
+BT
+1 0 0 1 65 272 Tm
+T*
+ET
+BT
+1 0 0 1 65 255 Tm
+T*
+ET
+
+endstream
+endobj
+10 0 obj
+<<
+/Author (Berezin Oleg)
+/CreationDate (D\07220261227131311\05305\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261227131311\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Assignment 1\056 Classes and Methods)
+/Trapped /False
+>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000337 00000 n 
+0000002528 00000 n 
+0000002569 00000 n 
+0000002676 00000 n 
+0000002785 00000 n 
+0000002974 00000 n 
+0000005452 00000 n 
+trailer
+<<
+/Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <38e44abe7ea8387c1e47b5188c033763> <38e44abe7ea8387c1e47b5188c033763> ]
+>>
+startxref
+5773
+%%EOF

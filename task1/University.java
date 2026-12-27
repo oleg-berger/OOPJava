@@ -6,7 +6,7 @@ public class University {
 
 
    public double getAverageCredit()
-{
+    {
     int count = 0;
     int sum = 0;
 
@@ -47,7 +47,7 @@ public class University {
             }
     }
 
-    return max;
+        return max;
     }
     public void addCourse(CourseClass course)
     {
